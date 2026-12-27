@@ -1,0 +1,16 @@
+{
+  "name": "奇门闯关",
+  "short_name": "奇门闯关",
+  "description": "以多邻国式短关卡学习奇门遁甲，含类象天梯与资料库。",
+  "lang": "zh-CN",
+  "start_url": "./#/",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f8f3e8",
+  "theme_color": "#1f4c3c",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
