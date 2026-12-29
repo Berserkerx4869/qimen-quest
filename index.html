@@ -1,9 +1,16 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="light">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#f4eee0" />
+    <script>
+      try {
+        if (localStorage.getItem('qimen-quest:theme') === 'dark') {
+          document.documentElement.dataset.theme = 'dark';
+        }
+      } catch (error) {}
+    </script>
     <meta name="description" content="奇门闯关：以多邻国式短关卡学习奇门遁甲，含类象天梯与资料库。" />
     <meta name="robots" content="noindex,nofollow" />
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
@@ -13,8 +20,8 @@
     <meta name="apple-mobile-web-app-title" content="奇门闯关" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <title>奇门闯关</title>
-    <script type="module" crossorigin src="./assets/index-CVjVVO-q.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-B-ImO8m8.css">
+    <script type="module" crossorigin src="./assets/index-CSge-fr7.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-wA3d-Eei.css">
   </head>
   <body>
     <div id="root"></div>
